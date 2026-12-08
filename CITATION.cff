@@ -1,0 +1,6 @@
+# Draft for author review. Add the verified author list before release.
+# The CFF 1.2.0 schema requires the authors field.
+cff-version: 1.2.0
+title: "Internal Computational Patterns of a Large Language Model Across Reasoning Prompting Strategies"
+type: software
+message: "Please cite the software using the verified author and release metadata once available."

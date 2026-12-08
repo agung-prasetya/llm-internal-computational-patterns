@@ -1,0 +1,59 @@
+# Local environments, caches and editor files
+.venv*/
+venv/
+env/
+.tox/
+.nox/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+/.cache/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Recordings, extracted features and experimental logs
+/output/
+/logs/
+*.pt
+*.pth
+*.safetensors
+*.log
+
+# Copyright and redistribution review required
+questions.jsonl
+answer_candidates*.csv
+answer_spans*.csv
+answer_token_features.csv
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Environment files and common credential stores
+.env
+.env.*
+*.env
+.envrc
+.netrc
+_netrc
+.pypirc
+.aws/
+.ssh/
+.codex/
+.agents/
+credentials
+credentials.*
+secrets/
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx

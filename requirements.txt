@@ -1,0 +1,9 @@
+# Recording environment. The original file specifies Python 3.11.
+# Install the CUDA 12.6 build of torch as described in README.md.
+torch==2.7.1
+transformers==4.52.4
+transformer-lens==2.16.1
+numpy==1.26.4
+
+# Original environment pin retained for provenance. Research scripts use CSV.
+pyarrow==25.0.1

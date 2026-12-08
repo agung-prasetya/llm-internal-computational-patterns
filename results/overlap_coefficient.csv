@@ -1,0 +1,4 @@
+comparison,overlap_coefficient
+Intra vs Inter,0.8624314489112228
+Intra vs Inter_same_question,0.7358040201005025
+Intra vs Inter_different_question,0.8605108877721943

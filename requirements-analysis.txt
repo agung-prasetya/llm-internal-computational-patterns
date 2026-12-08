@@ -1,0 +1,9 @@
+# CPU environment for the CSV-based analysis (steps 6–9 in README.md).
+# NumPy retains the original pin. Historical pandas and SciPy versions are unverified.
+numpy==1.26.4
+pandas
+scipy
+
+# The two archived figure sets report different Matplotlib versions.
+# Select the version for the stage being reproduced as described in README.md.
+matplotlib
